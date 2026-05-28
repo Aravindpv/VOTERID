@@ -1,0 +1,21 @@
+{
+  "dpi": [307],
+  "voterid_dpi": 278,
+  "resize_factor": 2.25,
+  "psm": 4,
+  "oem": 1,
+  "min_box_width": 150,
+  "min_box_height": 110,
+  "adaptive_threshold": false,
+  "threshold_block_size": 15,
+  "sanitize_voter_id": true,
+  "threshold_c": 8,
+  "enable_page_cache": true,
+  "preload_pages": true,
+  "force_gc_every": 5,
+  "serial_engine": "tesseract",
+  "serial_tesseract_psm": 7,
+  "serial_timeout_sec": 2,
+  "tessedit_char_whitelist_name": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz ",
+  "tessedit_char_whitelist_voterid": "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
+}
